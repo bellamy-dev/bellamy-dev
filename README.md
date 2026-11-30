@@ -47,13 +47,13 @@ Developpeur web, je construis des applications front-end modernes et je monte en
 
 ### Projets
 
-| Projet | Description | Stack |
-| :--- | :--- | :--- |
-| [**inventory**](https://github.com/bellamy-dev/inventory) | Gestion de stock avec drag and drop et routing | React 19, TypeScript, Tailwind, dnd-kit |
-| [**bellamy-meteo**](https://github.com/bellamy-dev/bellamy-meteo) | Application meteo connectee a une API | JavaScript, CSS |
-| [**chevaux**](https://github.com/bellamy-dev/chevaux) | Application web deployee sur Cloudflare Workers | Vite, JavaScript, Python |
-| [**api-dbz**](https://github.com/bellamy-dev/api-dbz) | Exploration de l'API Dragon Ball Z | JavaScript, Fetch API |
-| [**zod**](https://bellamy-dev.github.io/zod/) | Projet front deploye sur GitHub Pages | HTML, CSS, JavaScript |
+| Projet | Description | Stack | Lien |
+| :--- | :--- | :--- | :--- |
+| [**inventory**](https://github.com/bellamy-dev/inventory) | Gestion de stock avec drag and drop et routing | React 19, TypeScript, Tailwind, dnd-kit | [inventory.bellamy.stream](https://inventory.bellamy.stream) |
+| [**bellamy-meteo**](https://github.com/bellamy-dev/bellamy-meteo) | Application meteo connectee a une API | JavaScript, CSS | [bellamy-meteo.bellamy.stream](https://bellamy-meteo.bellamy.stream) |
+| [**chevaux**](https://github.com/bellamy-dev/chevaux) | Application web deployee sur Cloudflare | Vite, JavaScript, Python | [chevaux.bellamy.stream](https://chevaux.bellamy.stream) |
+| [**api-dbz**](https://github.com/bellamy-dev/api-dbz) | Exploration de l'API Dragon Ball Z | JavaScript, Fetch API | [api-dbz.bellamy.stream](https://api-dbz.bellamy.stream) |
+| [**zod**](https://github.com/bellamy-dev/zod) | Formulaire produit valide avec Zod | React, Express, Zod | [zod.bellamy.stream](https://zod.bellamy.stream) |
 
 ---
 
