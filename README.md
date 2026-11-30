@@ -17,7 +17,7 @@
 
 ### A propos
 
-Developpeur web en formation a l'**AFEC**, je construis des applications front-end modernes et je monte en competence sur le back-end.
+Developpeur web, je construis des applications front-end modernes et je monte en competence sur le back-end. Prochaine etape : integrer l'**Ecole 42**.
 
 - Je travaille principalement avec **React**, **TypeScript** et **Tailwind CSS**
 - J'apprends en ce moment **Node.js**, **SQL** et le deploiement sur **Cloudflare**
